@@ -1,0 +1,13 @@
+[project]
+name = "subsidios-vivienda-asignados-col"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "duckdb>=2.0.1",
+    "ipykernel>=7.4.0",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "polars>=2.2.0",
+    "pyarrow>=26.0.1",
+    "streamlit>=1.68.0",
+]
