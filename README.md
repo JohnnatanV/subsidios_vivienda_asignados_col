@@ -1,5 +1,7 @@
 # Subsidios de Vivienda Asignados en Colombia (2003–2026) — Proyecto BI End-to-End
 
+[![Abrir Dashboard en Vivo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://subsidios-vivienda-colombia.streamlit.app/)]
+
 Proyecto de **Business Intelligence y Analytics Engineering** sobre el histórico de subsidios familiares de vivienda asignados en Colombia (**87.173 registros · 1.008.105 hogares · $20,43 billones COP nominales · 1.069 municipios**).
 
 Diseñado bajo un enfoque **simple, autocontenido y autoexplicativo**, priorizando la calidad de datos, el razonamiento de negocio y la elección proporcional de herramientas.
@@ -15,7 +17,7 @@ data/raw/Subsidios_De_Vivienda_Asignados_20261104.csv   [BRONZE: 8.44 MB intacto
    └──▶ src/clean_data.py                               (Polars .pipe() + Data Quality Gates)
            │
            ▼
-data/processed/subsidios_clean.parquet                  [SILVER: ~775 KB tipados y validados]
+data/processed/subsidios_vivienda.parquet                  [SILVER: ~775 KB tipados y validados]
            │
            ▼  src/build_warehouse.py + sql/01_star_schema.sql + sql/02_kpi_views.sql
 data/processed/subsidios_bi.duckdb                      [GOLD: Modelo Estrella + 5 Vistas KPI]
