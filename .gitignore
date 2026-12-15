@@ -1,10 +1,7 @@
-
 .venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-data/procesed/*.csv
-data/raw/*.csv
 *.duckdb
 *.duckdb.wal
 .env
